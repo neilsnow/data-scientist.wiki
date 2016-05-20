@@ -6,10 +6,10 @@
 *2016年竞争环境如何，品牌的竞争策略设定*
 
 # 第二部分 市场营销
-**第3章 [营销策略](http://gitlab.alibaba-inc.com/Business-Data-Science/Data-Architect/wikis/ao/marketing-strategy)**  
-*1. [营销方法论](http://gitlab.alibaba-inc.com/Business-Data-Science/Data-Architect/wikis/ao/marketing-strategy-methodology)*  
+**第3章 [营销策略](https://github.com/neilsnow/data-scientist/wiki/marketing-strategy)**  
+*1. [营销方法论](https://github.com/neilsnow/data-scientist/wiki/ao-smith-marketing-methodology)*  
 方法论背书  
-*2. [A.O. Smith 营销策略](http://gitlab.alibaba-inc.com/Business-Data-Science/Data-Architect/wikis/ao/marketing-strategy)*  
+*2. [A.O. Smith 营销策略](https://github.com/neilsnow/data-scientist/wiki/marketing-strategy)*  
 根据方法论，结合A.O. Smith 2016年市场目标和竞争格局，选择对应的营销策略和目标量化  
 
 **第4章 [品类新人群](http://gitlab.alibaba-inc.com/Business-Data-Science/Data-Architect/wikis/ao/cate-user)**  
