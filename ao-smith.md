@@ -1,5 +1,5 @@
 # 第一部分 市场分析
-**第1章 [市场目标](http://gitlab.alibaba-inc.com/Business-Data-Science/Data-Architect/wikis/ao/market-goal)**  
+**第1章 [市场目标](https://github.com/neilsnow/data-scientist/wiki/ao-smith/market-goal)**  
 *2016年销售目标定多少是个问题*  
 
 **第2章 [竞争策略](http://gitlab.alibaba-inc.com/Business-Data-Science/Data-Architect/wikis/ao/compete-strategy)**  
