@@ -15,10 +15,10 @@
 **第4章 [品类新人群](https://github.com/neilsnow/data-scientist/wiki/ao-smith-cate-user)**  
 *识别品类潜在消费者，进行品牌价值传播，做大行业蛋糕*  
 
-**第5章 [竞品人群](http://gitlab.alibaba-inc.com/Business-Data-Science/Data-Architect/wikis/ao/cate-compete-user)**  
+**第5章 [竞品人群](https://github.com/neilsnow/data-scientist/wiki/ao-smith-cate-compete-user)**  
 *兴趣阶段的用户，进行促销转化，坚守市场份额*
 
-**第6章 [营销评估](http://gitlab.alibaba-inc.com/Business-Data-Science/Data-Architect/wikis/ao/performance-evaluation)**  
+**第6章 [营销评估](https://github.com/neilsnow/data-scientist/wiki/ao-smith-performance-evaluation)**  
 *经过品类新人群、竞品人群的连续性投放后，整体的营销效果评估* 
 
 # 第三部分 实证研究
