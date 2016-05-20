@@ -3,7 +3,7 @@
 # 第一部分 我们需要点儿行业Sense
 **第1章 [美妆](http://www.baidu.com)**  
 *我猜你一定没完全掌握化妆品选购与使用的小知识吧！*  
-**第2章 [A.O. Smith](http://www.baidu.com)**  
+**第2章 [A.O. Smith](https://github.com/neilsnow/data-scientist/wiki/ao-smith)**  
 *市场营销实践及知识沉淀*
 
 # 第二部分 性感的能力 #
